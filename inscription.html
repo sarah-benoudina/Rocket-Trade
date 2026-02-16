@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscrivez-vous - Rocket Trade</title>
+    <link rel="stylesheet" href="general.css">
+</head>
+<body>
+
+<header>
+<nav>
+<ul class="navbar">
+  <li><a href="accueil.html">Accueil</a></li>
+  <li><a href="fusee.html">Histoire</a></li>
+  <li><a href="actualite.html">L'actu de l'espace</a></li>
+  <li><a href="vols.html">Achetez vos vols</a></li>
+  <li><a href="presentation.html">Qui sommes nous?</a></li>
+  <li><a href="maquette.html">Maquettes</a></li>
+  <li><a href="inscription.html">Inscrivez-vous</a></li>
+  <li><a href="panier.html" class="panier-lien">Vos achats <span class="panier-compteur">0</span></a></li>
+</ul>
+</nav>
+</header>
+
+    <h1>Rejoignez Rocket Trade !</h1>
+    <p style="text-align:center;">Inscrivez-vous pour profiter de prix réduits, d'offres exclusives et de nos ventes privées saisonnières.</p>
+
+    <!-- Carte contenant le formulaire -->
+    <div style="max-width:500px; margin:30px auto; padding:30px; background:#111; border:2px solid darkred; border-radius:12px; box-shadow:0 8px 30px rgba(139,0,0,0.2);">
+
+        <div style="text-align:center; margin-bottom:25px;">
+            <div style="font-size:3em;">🚀</div>
+            <h2 style="background:none; padding:0; margin:10px 0 5px;">Créez votre compte</h2>
+            <p style="text-align:center; color:#888; font-size:0.9em;">Tous les champs sont obligatoires</p>
+        </div>
+
+        <form action="#" method="post" onsubmit="inscrire(event)">
+
+            <div class="champ-groupe">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+            </div>
+
+            <div class="champ-groupe">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom de famille" required>
+            </div>
+
+            <div class="champ-groupe">
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+            </div>
+
+            <div class="champ-groupe">
+                <label for="adresse">Adresse postale</label>
+                <input type="text" id="adresse" name="adresse" placeholder="Rue, ville, code postal" required>
+            </div>
+
+            <div class="champ-groupe">
+                <label for="date_naissance">Date de naissance</label>
+                <input type="date" id="date_naissance" name="date_naissance" required>
+            </div>
+
+            <button type="submit" class="bouton" style="width:100%; margin-top:10px; padding:14px; font-size:1.1em;">
+                ✨ S'inscrire gratuitement
+            </button>
+        </form>
+
+        <p style="text-align:center; margin-top:20px; color:#666; font-size:0.8em;">
+            En vous inscrivant, vous acceptez nos <a href="mentions.html">mentions légales</a>.<br>
+            Vos données ne seront jamais partagées.
+        </p>
+    </div>
+
+    <!-- Avantages -->
+    <div class="grille-maquettes" style="margin-top:30px; margin-bottom:30px;">
+        <div style="width:250px; background:#111; border:1px solid #333; border-radius:10px; padding:20px; text-align:center;">
+            <div style="font-size:2em;">💰</div>
+            <h3 style="color:white; margin:10px 0;">-10% exclusif</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">Remise immédiate sur votre première commande</p>
+        </div>
+        <div style="width:250px; background:#111; border:1px solid #333; border-radius:10px; padding:20px; text-align:center;">
+            <div style="font-size:2em;">📦</div>
+            <h3 style="color:white; margin:10px 0;">Livraison offerte</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">Dès 50€ d'achat pour les membres</p>
+        </div>
+        <div style="width:250px; background:#111; border:1px solid #333; border-radius:10px; padding:20px; text-align:center;">
+            <div style="font-size:2em;">🔔</div>
+            <h3 style="color:white; margin:10px 0;">Alertes nouveautés</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">Soyez les premiers informés des nouvelles maquettes</p>
+        </div>
+    </div>
+
+<footer>
+  <p>&copy; 2026 Rocket Trade - Projet personnel, site non-commercial</p>
+  <p>Contactez-nous via notre adresse mail: Rocket_Trade@icloud.com</p>
+  <p><a href="mentions.html">Mentions légales</a></p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// Fonction d'inscription simulée
+function inscrire(event) {
+    event.preventDefault();
+
+    var prenom = document.getElementById("prenom").value;
+    var email = document.getElementById("email").value;
+
+    // Afficher une notification de succès
+    var notif = document.createElement("div");
+    notif.innerHTML = "✅ Bienvenue " + prenom + " ! Votre inscription a été enregistrée.";
+    notif.style.position = "fixed";
+    notif.style.top = "80px";
+    notif.style.right = "20px";
+    notif.style.backgroundColor = "#16a34a";
+    notif.style.color = "white";
+    notif.style.padding = "15px 25px";
+    notif.style.borderRadius = "8px";
+    notif.style.zIndex = "9999";
+    notif.style.fontWeight = "bold";
+    notif.style.boxShadow = "0 4px 20px rgba(0,0,0,0.3)";
+    notif.style.maxWidth = "350px";
+    document.body.appendChild(notif);
+
+    // Disparition progressive après 3 secondes
+    setTimeout(function() {
+        notif.style.transition = "opacity 0.5s";
+        notif.style.opacity = "0";
+        setTimeout(function() {
+            document.body.removeChild(notif);
+        }, 500);
+    }, 3000);
+
+    // Réinitialiser le formulaire
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>

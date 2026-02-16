@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="general.css">
+    <title>Paiement - Rocket Trade</title>
+</head>
+<body>
+
+<header>
+<nav>
+<ul class="navbar">
+  <li><a href="accueil.html">Accueil</a></li>
+  <li><a href="fusee.html">Histoire</a></li>
+  <li><a href="actualite.html">L'actu de l'espace</a></li>
+  <li><a href="vols.html">Achetez vos vols</a></li>
+  <li><a href="presentation.html">Qui sommes nous?</a></li>
+  <li><a href="maquette.html">Maquettes</a></li>
+  <li><a href="inscription.html">Inscrivez-vous</a></li>
+  <li><a href="panier.html" class="panier-lien">Vos achats <span class="panier-compteur">0</span></a></li>
+</ul>
+</nav>
+</header>
+
+    <h1>💳 Paiement sécurisé</h1>
+    <p style="text-align:center; color:red; font-weight:bold;">⚠️ Site fictif — Aucune transaction réelle n'est effectuée</p>
+
+    <div class="paiement-conteneur">
+
+        <!-- Colonne gauche : formulaire de paiement -->
+        <div>
+            <h2 style="text-align:left; background:none;">Informations de paiement</h2>
+
+            <!-- Carte bancaire visuelle -->
+            <div class="carte-bancaire">
+                <div class="carte-logo">VISA</div>
+                <div class="carte-numero" id="carte-numero">•••• •••• •••• ••••</div>
+                <div class="carte-bas">
+                    <div>
+                        <div style="font-size:0.7em; color:#ccc;">Titulaire</div>
+                        <div id="carte-titulaire">VOTRE NOM</div>
+                    </div>
+                    <div>
+                        <div style="font-size:0.7em; color:#ccc;">Expire</div>
+                        <div id="carte-expiration">MM/AA</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulaire -->
+            <form onsubmit="validerPaiement(event)">
+                <div class="champ-groupe">
+                    <label for="titulaire">Nom du titulaire *</label>
+                    <input type="text" id="titulaire" placeholder="NOM PRÉNOM" required>
+                </div>
+
+                <div class="champ-groupe">
+                    <label for="numero-carte">Numéro de carte *</label>
+                    <input type="text" id="numero-carte" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                </div>
+
+                <div style="display:flex; gap:15px;">
+                    <div class="champ-groupe" style="flex:1;">
+                        <label for="expiration">Date d'expiration *</label>
+                        <input type="text" id="expiration" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+                    <div class="champ-groupe" style="flex:1;">
+                        <label for="cvv">CVV *</label>
+                        <input type="text" id="cvv" placeholder="123" maxlength="3" required>
+                    </div>
+                </div>
+
+                <div style="margin-top:20px;">
+                    <button type="submit" class="bouton bouton-vert" style="width:100%; font-size:1.1em; padding:15px;">
+                        🔒 Confirmer le paiement
+                    </button>
+                </div>
+
+                <p style="text-align:center; margin-top:15px; color:#888; font-size:0.85em;">
+                    🔐 Paiement sécurisé — Données chiffrées SSL
+                </p>
+            </form>
+
+            <div style="margin-top:15px;">
+                <a href="panier.html">← Retour au panier</a>
+            </div>
+        </div>
+
+        <!-- Colonne droite : résumé de commande -->
+        <div>
+            <div class="panier-resume" id="resume-commande">
+                <!-- Rempli par JavaScript -->
+            </div>
+        </div>
+
+    </div>
+
+<footer>
+  <p>&copy; 2026 Rocket Trade - Projet personnel, site non-commercial</p>
+  <p>Contactez-nous via notre adresse mail: Rocket_Trade@icloud.com</p>
+  <p><a href="mentions.html">Mentions légales</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

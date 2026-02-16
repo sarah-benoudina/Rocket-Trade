@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="general.css">
+    <title>Maquettes de Fusées - Rocket Trade</title>
+</head>
+<body>
+
+<header>
+<nav>
+<ul class="navbar">
+  <li><a href="accueil.html">Accueil</a></li>
+  <li><a href="fusee.html">Histoire</a></li>
+  <li><a href="actualite.html">L'actu de l'espace</a></li>
+  <li><a href="vols.html">Achetez vos vols</a></li>
+  <li><a href="presentation.html">Qui sommes nous?</a></li>
+  <li><a href="maquette.html">Maquettes</a></li>
+  <li><a href="inscription.html">Inscrivez-vous</a></li>
+  <li><a href="panier.html" class="panier-lien">Vos achats <span class="panier-compteur">0</span></a></li>
+</ul>
+</nav>
+</header>
+
+    <h1>Nos maquettes à petits prix</h1>
+    <p style="text-align:center;">Nous vous proposons une sélection de maquettes pour débutants à construire - pas besoin de se ruiner pour devenir collectionneur :)</p>
+
+    <!-- Grille de maquettes -->
+    <div class="grille-maquettes">
+
+        <!-- Maquette Saturn V -->
+        <div class="carte-maquette">
+            <img src="maquette_saturn.jpg" alt="Maquette Saturn V">
+            <h3>Maquette Saturn V</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">La plus emblématique des fusées à reconstruire</p>
+            <div class="prix">29,99 €</div>
+            <button class="bouton" onclick="ajouterAuPanier(1)">🛒 Ajouter au panier</button>
+            <br><br>
+            <small>©Rue des maquettes [<a href="https://www.rue-des-maquettes.com/revell-maquette-espace-coffret-50-ans-apollo-11-fusee-saturne-v.196436.html">Source</a>]</small>
+        </div>
+
+        <!-- Maquette Starship -->
+        <div class="carte-maquette">
+            <img src="maquette_starship.jpg" alt="Maquette SpaceX Starship">
+            <h3>Maquette SpaceX Starship</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">Une petite maquette de la plus grande fusée du monde</p>
+            <div class="prix">32,99 €</div>
+            <button class="bouton" onclick="ajouterAuPanier(2)">🛒 Ajouter au panier</button>
+            <br><br>
+            <small>©Amazon [<a href="https://www.amazon.fr/BiKiBao-SpaceX-Starship-Rocket-Model/dp/B0CZDZXK18">Source</a>]</small>
+        </div>
+
+        <!-- Maquette SLS -->
+        <div class="carte-maquette">
+            <img src="maquette_SLS.jpg" alt="Maquette NASA SLS">
+            <h3>Maquette NASA SLS</h3>
+            <p style="text-align:center; font-size:0.9em; color:#ccc;">Serez-vous plus efficaces que la NASA pour la construire ? :)</p>
+            <div class="prix">93,99 €</div>
+            <button class="bouton" onclick="ajouterAuPanier(3)">🛒 Ajouter au panier</button>
+            <br><br>
+            <small>©Revell [<a href="https://revell.com/fr-eu/products/037609090-nasa-artemis-space-launch-system-sls">Source</a>]</small>
+        </div>
+
+    </div>
+
+<footer>
+  <p>&copy; 2026 Rocket Trade - Projet personnel, site non-commercial</p>
+  <p>Contactez-nous via notre adresse mail: Rocket_Trade@icloud.com</p>
+  <p><a href="mentions.html">Mentions légales</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

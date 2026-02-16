@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="general.css">
+    <title>Commande confirmée - Rocket Trade</title>
+</head>
+<body>
+
+<header>
+<nav>
+<ul class="navbar">
+  <li><a href="accueil.html">Accueil</a></li>
+  <li><a href="fusee.html">Histoire</a></li>
+  <li><a href="actualite.html">L'actu de l'espace</a></li>
+  <li><a href="vols.html">Achetez vos vols</a></li>
+  <li><a href="presentation.html">Qui sommes nous?</a></li>
+  <li><a href="maquette.html">Maquettes</a></li>
+  <li><a href="inscription.html">Inscrivez-vous</a></li>
+  <li><a href="panier.html" class="panier-lien">Vos achats <span class="panier-compteur">0</span></a></li>
+</ul>
+</nav>
+</header>
+
+    <div class="confirmation-box">
+        <div class="check-icone">✅</div>
+        <h2 style="background:none;">Commande confirmée !</h2>
+        <p style="text-align:center; color:#ccc;">
+            Merci pour votre commande chez Rocket Trade !
+        </p>
+        <div class="numero-commande" id="numero-commande">RT-2026-XXXXX</div>
+        <p style="text-align:center; color:#ccc; font-size:0.95em;">
+            Un email de confirmation a été envoyé à votre adresse.<br>
+            Votre maquette sera expédiée sous 3 à 5 jours ouvrés.
+        </p>
+
+        <div class="etapes-box">
+            <h3 style="color:white; background:none; padding:0;">📋 Prochaines étapes</h3>
+            <p>
+                1. Réception de l'email de confirmation<br>
+                2. Préparation de votre colis<br>
+                3. Expédition sous 3 à 5 jours ouvrés<br>
+                4. Livraison à votre domicile<br>
+                5. Construction de votre maquette ! 🚀
+            </p>
+        </div>
+
+        <div style="margin-top:30px;">
+            <a href="maquette.html" class="bouton">Continuer mes achats</a>
+            <a href="accueil.html" class="bouton bouton-bleu" style="margin-left:10px;">Retour à l'accueil</a>
+        </div>
+    </div>
+
+<footer>
+  <p>&copy; 2026 Rocket Trade - Projet personnel, site non-commercial</p>
+  <p>Contactez-nous via notre adresse mail: Rocket_Trade@icloud.com</p>
+  <p><a href="mentions.html">Mentions légales</a></p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    // Generation d'un numero de commande aleatoire
+    var numero = "RT-2026-" + Math.floor(10000 + Math.random() * 90000);
+    document.getElementById("numero-commande").textContent = numero;
+</script>
+</body>
+</html>

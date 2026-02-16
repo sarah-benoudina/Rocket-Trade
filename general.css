@@ -1,0 +1,617 @@
+/* ============================================
+   ROCKET TRADE - Feuille de style principale
+   Site de vente de maquettes et vols spatiaux
+   Auteur : Sarah
+   Date : Fevrier 2026
+   ============================================ */
+
+/* --- RESET : on enleve les marges par defaut --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- CORPS DE LA PAGE --- */
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    padding-top: 70px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* --- TITRES --- */
+h1, h2 {
+    color: red;
+    margin: 2rem auto;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+h1 {
+    background-color: darkred;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* --- PARAGRAPHES ET IMAGES --- */
+p, img {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+p {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+img {
+    max-width: 60%;
+    height: auto;
+    display: block;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+}
+
+/* ============================================
+   BARRE DE NAVIGATION
+   ============================================ */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    margin: 0;
+    background: #1a1a1a;
+    border-bottom: 2px solid darkred;
+}
+
+nav {
+    background: #1a1a1a;
+    padding: 0.8rem 1rem;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li {
+    margin: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 0.5rem 0.8rem;
+    transition: color 0.3s, background-color 0.3s;
+    display: block;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+/* Changement d'apparence au survol */
+.navbar a:hover {
+    color: white;
+    background-color: darkred;
+}
+
+/* Icone panier avec compteur */
+.panier-lien {
+    position: relative;
+}
+
+.panier-compteur {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    font-size: 0.65em;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* ============================================
+   CARTES
+   ============================================ */
+.card-style {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #111;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 2px solid darkred;
+    text-align: left;
+}
+
+.card-style img {
+    max-width: 80%;
+    margin: 1rem auto;
+}
+
+.card-style h2 {
+    text-align: center;
+}
+
+.card-style p {
+    padding: 0 10px;
+}
+
+/* ============================================
+   TABLEAUX
+   ============================================ */
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    max-width: 900px;
+    width: 90%;
+}
+
+table, th, td {
+    border: 1px solid red;
+    padding: 10px;
+}
+
+th {
+    background-color: darkred;
+    color: white;
+    text-align: left;
+    font-weight: bold;
+}
+
+td {
+    text-align: left;
+}
+
+tr:hover {
+    background-color: rgba(139, 0, 0, 0.2);
+}
+
+/* ============================================
+   GRILLE DE MAQUETTES
+   ============================================ */
+.grille-maquettes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.carte-maquette {
+    width: 300px;
+    background: #111;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Animation au survol */
+.carte-maquette:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(139, 0, 0, 0.3);
+}
+
+.carte-maquette img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+.carte-maquette h3 {
+    color: white;
+    margin: 10px 0 5px;
+}
+
+.carte-maquette .prix {
+    color: #ff6b6b;
+    font-size: 1.4em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ============================================
+   BOUTONS
+   ============================================ */
+.bouton {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bouton:hover {
+    background-color: #b91c1c;
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: white;
+}
+
+.bouton-vert {
+    background-color: #16a34a;
+}
+
+.bouton-vert:hover {
+    background-color: #15803d;
+}
+
+.bouton-bleu {
+    background-color: #294e90;
+}
+
+.bouton-bleu:hover {
+    background-color: #1565c0;
+}
+
+/* ============================================
+   PANIER
+   ============================================ */
+.panier-vide {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.panier-vide .icone-vide {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+
+.panier-contenu {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.panier-article {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.panier-article img {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 0;
+    max-width: 100px;
+}
+
+.panier-article-info {
+    flex: 1;
+}
+
+.panier-article-info h3 {
+    color: white;
+    margin: 0 0 5px;
+    padding: 0;
+}
+
+.panier-article-prix {
+    color: #ff6b6b;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Controles de quantite */
+.quantite-controle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantite-controle button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #444;
+    background-color: #222;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.quantite-controle button:hover {
+    background-color: darkred;
+}
+
+.bouton-supprimer {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 1.3em;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.2s;
+}
+
+.bouton-supprimer:hover {
+    transform: scale(1.2);
+}
+
+/* Resume du panier */
+.panier-resume {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #111;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.ligne-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    font-size: 1.05em;
+}
+
+.ligne-total:last-of-type {
+    border-bottom: none;
+    font-size: 1.3em;
+    font-weight: bold;
+    padding-top: 15px;
+}
+
+.ligne-total .montant {
+    color: #ff6b6b;
+}
+
+/* ============================================
+   PAIEMENT
+   ============================================ */
+.paiement-conteneur {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    text-align: left;
+}
+
+.carte-bancaire {
+    background: linear-gradient(135deg, #8b0000, #4a0000);
+    border-radius: 16px;
+    padding: 25px;
+    color: white;
+    margin-bottom: 25px;
+    max-width: 380px;
+    aspect-ratio: 1.586;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.carte-bancaire .carte-logo {
+    text-align: right;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.carte-bancaire .carte-numero {
+    font-size: 1.3em;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.carte-bancaire .carte-bas {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9em;
+}
+
+/* Champs de formulaire */
+.champ-groupe {
+    margin-bottom: 15px;
+}
+
+.champ-groupe label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.champ-groupe input {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 8px;
+    color: white;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.champ-groupe input:focus {
+    outline: none;
+    border-color: darkred;
+}
+
+/* ============================================
+   CONFIRMATION
+   ============================================ */
+.confirmation-box {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.confirmation-box .check-icone {
+    font-size: 5em;
+    margin-bottom: 20px;
+}
+
+.numero-commande {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #111;
+    border: 2px solid darkred;
+    border-radius: 8px;
+    color: #ff6b6b;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.etapes-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: #111;
+    border-radius: 10px;
+    border: 1px solid #333;
+    text-align: left;
+}
+
+/* ============================================
+   LIENS
+   ============================================ */
+a {
+    color: lightskyblue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a img {
+    cursor: pointer;
+    border: 1px solid #333;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+a img:hover {
+    transform: scale(1.03);
+}
+
+/* ============================================
+   PIED DE PAGE
+   ============================================ */
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 2px solid darkred;
+}
+
+footer p {
+    text-align: center;
+    max-width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: lightskyblue;
+}
+
+/* ============================================
+   SECTIONS ACTU
+   ============================================ */
+.actu {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.actu h2 {
+    text-align: left;
+    font-size: 1.2em;
+}
+
+/* ============================================
+   SOURCES
+   ============================================ */
+small {
+    color: #888;
+    font-size: 0.8em;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .paiement-conteneur {
+        grid-template-columns: 1fr;
+    }
+
+    .panier-article {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    img {
+        max-width: 90%;
+    }
+
+    .grille-maquettes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carte-maquette {
+        width: 90%;
+    }
+}
